@@ -1,0 +1,8 @@
+Resoureces tham khảo để bám sát
+link 1 số git repo mà tôi muốn bám sát:
+https://github.com/ByteByteGoHq/system-design-101
+https://github.com/karanpratapsingh/system-design
+https://github.com/donnemartin/system-design-primer
+
+link sách system design của Alex Xu (nếu nếu link nặng quá thì search sách System Design của tác giả Alex Xu trên internet nhé)
+https://github.com/aasthas2022/SDE-Interview-and-Prep-Roadmap/blob/main/System%20Design/Resources/System%20Design%20Interview%20by%20Alex%20Xu.pdf
