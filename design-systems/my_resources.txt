@@ -6,3 +6,6 @@ https://github.com/donnemartin/system-design-primer
 
 link sách system design của Alex Xu (nếu nếu link nặng quá thì search sách System Design của tác giả Alex Xu trên internet nhé)
 https://github.com/aasthas2022/SDE-Interview-and-Prep-Roadmap/blob/main/System%20Design/Resources/System%20Design%20Interview%20by%20Alex%20Xu.pdf
+
+link sách drive
+https://drive.google.com/drive/folders/1xw7Hvmlo6GL3_ASNIgggPs_voMMHklsF?usp=sharing
