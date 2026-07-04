@@ -1,3 +1,5 @@
+regex url simple: https?://[^)]+
+web regex: https://regexr.com/
 - [ ] [Read Replica Pattern](https://bytebytego.com/guides/read-replica-pattern)
 - [ ] [Pessimistic vs Optimistic Locking](https://bytebytego.com/guides/pessimistic-vs-optimistic-locking)
 - [ ] [How to Upload a Large File to S3](https://bytebytego.com/guides/how-to-upload-a-large-file-to-s3)
